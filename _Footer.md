@@ -1,2 +1,2 @@
-Created by Mike Pistolesi
+Created by Mike Pistolesi <br />
 visuals by Collin Guetta
