@@ -1,3 +1,5 @@
+# Navigator
+
 Branches:
 * main -> Latest version of Navigator in Python 
 * packaged -> Navigator v0.1.0 in an executable
