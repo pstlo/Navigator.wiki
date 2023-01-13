@@ -6,8 +6,3 @@ Branches:
 * widescreen -> 2 : 1 aspect ration version of Navigator
 * textureless -> early version of Navigator
 
-
-
-
-Created by Mike Pistolesi <br />
-visuals by Collin Guetta
