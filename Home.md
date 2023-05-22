@@ -1,7 +1,5 @@
 ![title](https://github.com/pstlo/Navigator/assets/119834037/6584a52e-8fbf-4ae0-998d-033bcf2da310)
 
-# Navigator 
-
 **Created by Mike Pistolesi**\
 with art by Collin Guetta\
 music by Dylan Kusenko\
