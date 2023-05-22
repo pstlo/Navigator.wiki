@@ -26,7 +26,26 @@
 
 _(If you are an actual developer, you probably already know what you are doing. This is intended for my friends, or anyone else who wants to mess around with the game)_
 
+# Documentation
 
+## Classes
+* Settings
+* Assets
+* Unlocks
+* Game
+* Event
+* Menu
+* Player
+* Obstacle
+* Cave
+* Laser
+* EnemyLaser
+* Explosion
+* Point
+* Icon
+* BackgroundShip
+
+### 
 **Created by Mike Pistolesi**\
 with art by Collin Guetta\
 music by Dylan Kusenko\
