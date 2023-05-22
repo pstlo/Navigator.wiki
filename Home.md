@@ -1,4 +1,8 @@
-![image](https://user-images.githubusercontent.com/119834037/212812065-8ee402e9-1e59-42b0-956c-334b5e0133ab.png)
+![title](https://github.com/pstlo/Navigator/assets/119834037/6584a52e-8fbf-4ae0-998d-033bcf2da310)
+
+Welcome to the official wiki for Navigator. 
 
 Created by Mike Pistolesi <br />
 with art by Collin Guetta
+music by Dylan Kusenko
+& game over music by Simon Colker
