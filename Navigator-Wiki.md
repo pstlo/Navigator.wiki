@@ -24,7 +24,7 @@
   * on Windows, use `python Navigator.py`
   * on MacOS and Linux, use `python3 Navigator.py`
 
-_(If you are an actual developer, you probably already know what you are doing. This is intended for my friends, or anyone else who wants to mess around with the game)_
+_If you are an actual developer, you probably already know what you are doing. This is intended for my friends, or anyone else who wants to mess around with the game_
 
 ***
 
