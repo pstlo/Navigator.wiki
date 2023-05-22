@@ -26,6 +26,8 @@
 
 _(If you are an actual developer, you probably already know what you are doing. This is intended for my friends, or anyone else who wants to mess around with the game)_
 
+***
+
 # Documentation
 
 ## Classes
