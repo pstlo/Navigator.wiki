@@ -1,0 +1,25 @@
+# Getting Started
+
+## Players:
+* To download the latest version of Navigator, head over to the [downloads page](https://pstlo.github.io/navigator/downloads.html) and select the version for your operating system. 
+  * _Versions marked with a 'C' indicate that the python script was first converted to Cython for potential performance improvements. Performance improvements may be negligible, as the code is being converted automatically (as of `v0.4.9`)_
+  * _In the event that the download is flagged by your browser, you may have to allow it in order to continue. This will likely persist until Navigator is code signed_
+* Extract the .zip file and run Navigator
+  * _On Windows, if the program is flagged by Windows Defender, click 'more info' and then 'run'. This will only happen on the first launch_
+  * _On MacOS, if the program is marked unsafe, you will have to first right click, then open it. This will also only happen on the first launch_
+
+## Developers:
+* You will need python 3, preferably the latest stable version. 
+* Download and install python, and check the box that says "ADD TO PATH"
+* Open up your terminal or command prompt and use the following commands to install the required packages:
+  * `pip3 install pygame` core game modules
+  * `pip3 install python-dotenv` for loading environment variables
+  * `pip3 install cryptography` for encrypting and decrypting game records
+  * `pip3 install pypresence` for Discord presence
+  * _On Windows, you may be able to use `pip` instead of `pip3`_
+  * _On Linux, especially Raspberry Pi, you may need to do a few `apt-get`'s to get the drivers necessary for graphics and fonts_
+* Navigate to Navigator-main and run the program
+  * on Windows, use `python Navigator.py`
+  * on MacOS and Linux, use `python3 Navigator.py`
+
+_(If you are an actual developer, you probably already know what you are doing. This is intended for my friends, or anyone else who wants to mess around with the game)_
