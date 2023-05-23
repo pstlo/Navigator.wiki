@@ -19,7 +19,7 @@
   * `pip install cryptography` for encrypting and decrypting game records
   * `pip install pypresence` for Discord presence
   * `pip install pypresence` for Discord presence
-  * `pip install dnspython` for connecting to database
+  * `pip install dnspython` for connecting to leaderboard database
   * `python -m pip install pymongo==3.11` for database module
   * _You may need to use `pip3` or `python3` depending on your system_
   * _On Linux, especially Raspberry Pi, you may need to do a few `apt-get`'s to get the drivers necessary for graphics and fonts_
