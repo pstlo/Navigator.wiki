@@ -14,11 +14,13 @@
 * You will need python 3, preferably the latest stable version. 
 * Download and install python, and check the box that says "ADD TO PATH"
 * Open up your terminal or command prompt and use the following commands to install the required packages:
-  * `pip3 install pygame` core game modules
-  * `pip3 install python-dotenv` for loading environment variables
-  * `pip3 install cryptography` for encrypting and decrypting game records
-  * `pip3 install pypresence` for Discord presence
-  * _On Windows, you may be able to use `pip` instead of `pip3`_
+  * `pip install pygame` core game modules
+  * `pip install python-dotenv` for loading environment variables
+  * `pip install cryptography` for encrypting and decrypting game records
+  * `pip install pypresence` for Discord presence
+  * `pip install pypresence` for Discord presence
+  * `pip install dnspython` for connecting to database
+  * _You may need to use `pip3` depending on your system_
   * _On Linux, especially Raspberry Pi, you may need to do a few `apt-get`'s to get the drivers necessary for graphics and fonts_
 * Navigate to Navigator-main and run the program
   * on Windows, use `python Navigator.py`
