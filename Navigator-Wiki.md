@@ -11,7 +11,7 @@
   * _On MacOS, if the program is marked unsafe, you will have to first right click, then open it. This will also only happen on the first launch_
 
 ## Developers:
-* You will need python 3, preferably the latest stable version. 
+* You will need Python 3, preferably the latest stable version. 
 * Download and install python, and check the box that says "ADD TO PATH"
 * Open up your terminal or command prompt and use the following commands to install the required packages:
   * `pip install pygame` core game modules
