@@ -34,21 +34,40 @@ _If you are an actual developer, you probably already know what you are doing. T
 # Documentation
 
 ## Classes
-* Settings
-* Assets
-* Unlocks
-* Game
-* Event
-* Menu
-* Player
-* Obstacle
-* Cave
-* Laser
-* EnemyLaser
-* Explosion
-* Point
-* Icon
-* BackgroundShip
+* ### Settings
+  * Variables
+    * _list_ `screenSize` define game screen height and width ([800,800])
+    * _int_ `fps` clock tick rate (60)
+    * _bool_ `fullScreen` indicate screen mode (False)
+    * _bool_ `showFPS` display frame rate in window caption (False)
+    * _bool_ `useController` allow controller input (True)
+    * _bool_ `cursorMode` allow cursor input (True)
+    * _int_ `cursorFollowDistance` cursor follow deadzone (25)
+    * _int_ `cursorRotateDistance` cursor rotation deadzone (10)
+    * _int_ `cursorThickness` set crosshair thickness (2)
+    * _bool_ `showHUD` draw game HUD (True)
+    * _list_ `shieldColor` shield UI color ([0,0,255])
+    * _list_ `fullShieldColor` shield UI color when charged ([0,255,255])
+    * _list_ `fuelColor` fuel UI color ([255,0,0])
+    * _int_ `timerDelay` game clock tick delay in ms (1000)
+    * _int_ `pauseMax` max allowed user pauses per game (5)
+    * _list_ `spawnRange` power-up spawn range ([0.15,0.85])
+
+    
+* ### Assets
+* ### Unlocks
+* ### Game
+* ### Event
+* ### Menu
+* ### Player
+* ### Obstacle
+* ### Cave
+* ### Laser
+* ### EnemyLaser
+* ### Explosion
+* ### Point
+* ### Icon
+* ### BackgroundShip
 
 ***
 
