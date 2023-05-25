@@ -52,7 +52,9 @@ _If you are an actual developer, you probably already know what you are doing. T
     * _int_ `timerDelay` game clock tick delay in ms (1000)
     * _int_ `pauseMax` max allowed user pauses per game (5)
     * _list_ `spawnRange` power-up spawn range ([0.15,0.85])
-
+    * _int_ `spawnVertices` power-up spawn area shape vertex count (8)
+    * _int_ `pointSize` scaled power-up size (25)
+    * _int_ `playerShieldSize` player shield visual size (48)
     
 * ### Assets
 * ### Unlocks
