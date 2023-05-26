@@ -57,7 +57,7 @@ _If you are an actual developer, you probably already know what you are doing. T
     * _int_ `playerShieldSize` player shield visual size (48)
     * _int_ `shieldVisualDuration` player shield visual duration (250)
     * _int_ `minDistanceToPoint` minimum distance between power-up spawns (100)
-    * _int_ `maxRandomAttempts` maximum attempts at generating a power-up at minimum distance (100)
+    * _int_ `maxRandomAttempts` maximum attempts at generating a valid power-up (100)
     * _bool_ `showBackgroundCloud` draw moving cloud over the background (True)
     * _int_ `cloudSpeed` background cloud movement speed (1)
     * _int_ `cloudStart` background cloud starting Y coordinate (-1000)
