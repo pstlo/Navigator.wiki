@@ -72,6 +72,13 @@ _If you are an actual developer, you probably already know what you are doing. T
     * _bool_ `showVersion` show game version on home screen (True)
     * _bool_ `showMenuIcons` show UFO and meteor icons on home screen (True)
     * _int_ `stageUpCloudStartPos` stage up cloud starting Y coordinate (-900)
+    * _int_ `stageUpCloudSpeed` stage up cloud movement speed (8)
+    * _int_ `mainCreditsSpeed` credits movement speed (1)
+    * _int_ `mainCreditsDelay` credits movment speed delay (10)
+    * _int_ `extraCreditsSize` supporter text size (50)
+    * _int_ `maxExtras` maximum supporter names on screen at a time (3)
+
+
 * ### Assets
 * ### Unlocks
 * ### Game
