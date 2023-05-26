@@ -55,7 +55,23 @@ _If you are an actual developer, you probably already know what you are doing. T
     * _int_ `spawnVertices` power-up spawn area shape vertex count (8)
     * _int_ `pointSize` scaled power-up size (25)
     * _int_ `playerShieldSize` player shield visual size (48)
-    
+    * _int_ `shieldVisualDuration` player shield visual duration (250)
+    * _int_ `minDistanceToPoint` minimum distance between power-up spawns (100)
+    * _int_ `maxRandomAttempts` maximum attempts at generating a power-up at minimum distance (100)
+    * _bool_ `showBackgroundCloud` draw moving cloud over the background (True)
+    * _int_ `cloudSpeed` background cloud movement speed (1)
+    * _int_ `cloudStart` background cloud starting Y coordinate (-1000)
+    * _float_ `cloudSpeedAdder` background cloud movement speed increment between levels (0.5)
+    * _list_ `primaryFontColor` main game font color ([0,255,0])
+    * _list_ `secondaryFontColor` secondary game font color ([255,255,255])
+    * _int_ `maxIcons` maximum number of meteors on home screen (5)
+    * _int_ `maxIconSpeed` maximum home screen meteor speed (5)
+    * _int_ `maxIconRotationSpeed` maximum home screen meteor rotation speed (3)
+    * _int_ `minIconSize` minimum home screen meteor size (30)
+    * _int_ `maxIconSize` maximum home screen meteor size (100)
+    * _bool_ `showVersion` show game version on home screen (True)
+    * _bool_ `showMenuIcons` show UFO and meteor icons on home screen (True)
+    * _int_ `stageUpCloudStartPos` stage up cloud starting Y coordinate (-900)
 * ### Assets
 * ### Unlocks
 * ### Game
