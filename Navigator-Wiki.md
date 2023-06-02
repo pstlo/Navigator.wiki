@@ -33,6 +33,8 @@ _If you are an actual developer, you probably already know what you are doing. T
 
 # Documentation (in progress)
 
+This is an attempt at giving some sort of explanation of my code. First of all, I want to apologize to anyone whose eyes I may have offended whilst attempting to read my code. It is not standardized by any means, nor is it particularly well written. However, it functions as intended, as far as I know. Feel free to report bugs or leave feedback [here](https://pstlo.github.io/navigator/feedback.html))
+
 ## Classes
 * ### Settings
   * Variables
@@ -102,9 +104,7 @@ _If you are an actual developer, you probably already know what you are doing. T
     * _int_ `heatSeekDelay` time before player shot projectile starts heat seeking (15)
     * _bool_ `heatSeekNeedsTarget` explode projectile if target not found (False)
 
-    
-
-
+  
 * ### Assets
 * ### Unlocks
 * ### Game
