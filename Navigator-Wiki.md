@@ -1,5 +1,7 @@
 ![title](https://github.com/pstlo/Navigator/assets/119834037/6584a52e-8fbf-4ae0-998d-033bcf2da310)
 
+Feel free to report bugs or leave feedback [here](https://pstlo.github.io/navigator/feedback.html)
+
 # Getting Started
 
 ## Players:
@@ -33,7 +35,7 @@ _If you are an actual developer, you probably already know what you are doing. T
 
 # Documentation (in progress)
 
-This is an attempt at giving some sort of explanation of my code. First of all, I want to apologize to anyone whose eyes I may have offended whilst attempting to read my code. It is not standardized by any means, nor is it particularly well written. However, it functions as intended, as far as I know. Feel free to report bugs or leave feedback [here](https://pstlo.github.io/navigator/feedback.html))
+I want to apologize to anyone whose eyes I may have offended whilst attempting to read my code. It is not standardized by any means, nor is it particularly well written, but it's not rocket science.
 
 ## Classes
 * ### Settings
