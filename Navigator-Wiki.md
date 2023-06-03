@@ -113,42 +113,32 @@ Here is a brief and unprofessional breakdown of the source code:
      * Objects loaded using various pygame methods are stored in class variables.
 
   * Functions
-    * resources(_relative_)
+
+    * `resources(_relative_)`
       * Returns the correct path to the given asset, depending on being run from executable
       * _relative_ is a string representing the relative path to the asset being loaded
     
-    * storeRecords(_records_)
-      * Writes _records_ dictionary to file
+    * `storeRecords(_records_)` Writes _records_ dictionary to file
 
-    * loadRecords()
-      * Read and return records from file
+    * `loadRecords()`Read and return records from file
 
-    * loadGameOverMusic()
-      * Load and set game over music loop
+    * `loadGameOverMusic()` Load and set game over music loop
 
-    * loadMenuMusic()
-      * Load and set menu music loop
+    * `loadMenuMusic()` Load and set menu music loop
     
-    * loadSoundtrack()
-      * Load game soundtrack and set music queue
+    * `loadSoundtrack()` Load game soundtrack and set music queue
 
-    * getDefaultRecords()
-      * Returns game records dictionary for a new user
+    * `getDefaultRecords()` Returns game records dictionary for a new user
 
-    * getDefaultUnlocks()
-      * Returns game unlocks dictionary for a new user
+    * `getDefaultUnlocks()` Returns game unlocks dictionary for a new user
 
-    * getLeaderboardClient()
-      * Returns leaderboard database client object using PyMongo
+    * `getLeaderboardClient()` Returns leaderboard database client object using PyMongo
 
-    * getLeaders()
-      * Returns leaderboard dictionary
+    * `getLeaders()` Returns leaderboard dictionary
 
-    * uploadRecords(_records_)
-      * Uploads _records_ dictionary to leaderboard database
+    * `uploadRecords(_records_)` Uploads _records_ dictionary to leaderboard database
 
-    * getNewID()
-      * get a new user ID for leaderboard database connection
+    * `getNewID()` get a new user ID for leaderboard database connection
 
 * ### Unlocks
 * ### Game
