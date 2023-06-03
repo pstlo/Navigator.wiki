@@ -35,7 +35,9 @@ _If you are an actual developer, you probably already know what you are doing. T
 
 # Documentation (in progress)
 
-I want to apologize to anyone whose eyes I may have offended whilst attempting to read my code. It is not standardized by any means, nor is it particularly well written, but it's not rocket science.
+I would like to apologize to anyone whose eyes I may have offended whilst attempting to read my code. It is not standardized by any means, nor is it particularly well written. I intend to break the source code up into multiple files if needed, but for now am using indentation folding in my IDEs to keep my sanity while writing.
+
+Here is a brief and unprofessional breakdown of the source code:
 
 ## Classes
 * ### Settings
@@ -78,14 +80,12 @@ I want to apologize to anyone whose eyes I may have offended whilst attempting t
     * _int_ `stageUpCloudStartPos` stage up cloud starting Y coordinate (-900)
     * _int_ `stageUpCloudSpeed` stage up cloud movement speed (8)
     * _int_ `mainCreditsSpeed` credits movement speed (1)
-    * _int_ `mainCreditsDelay` credits movement speed delay (10)
     * _int_ `extraCreditsSize` supporter text size (50)
     * _int_ `maxExtras` maximum supporter names on screen at a time (3)
     * _int_ `minBackgroundShipSpeed` minimum supporter movement speed (2)
     * _int_ `maxBackgroundShipSpeed` maximum supporter movement speed (3)
     * _int_ `minBackgroundShipSize` minimum supporter background size  (50)
     * _int_ `maxBackgroundShipSize` maximum supporter background size (100)
-    * _int_ `backgroundShipDelay` supporter movement delay (15)
     * _int_ `minBackgroundShipSpawnDelay` minimum supporter spawn delay (500)
     * _int_ `maxBackgroundShipSpawnDelay` maximum supporter spawn delay (3000)
     * _bool_ `showBackgroundShips` display supporter backgrounds in credits menu (True)
