@@ -114,11 +114,11 @@ Here is a brief and unprofessional breakdown of the source code:
 
   * Functions
 
-    * `resources(_relative_)`
+    * `resources(relative)`
       * Returns the correct path to the given asset, depending on being run from executable
       * _relative_ is a string representing the relative path to the asset being loaded
     
-    * `storeRecords(_records_)` Writes _records_ dictionary to file
+    * `storeRecords(records)` Writes _records_ dictionary to file
 
     * `loadRecords()`Read and return records from file
 
@@ -136,7 +136,7 @@ Here is a brief and unprofessional breakdown of the source code:
 
     * `getLeaders()` Returns leaderboard dictionary
 
-    * `uploadRecords(_records_)` Uploads _records_ dictionary to leaderboard database
+    * `uploadRecords(records)` Uploads _records_ dictionary to leaderboard database
 
     * `getNewID()` get a new user ID for leaderboard database connection
 
