@@ -28,6 +28,7 @@ Feel free to report bugs or leave feedback [here](https://pstlo.github.io/naviga
 * Navigate to Navigator-main and run the program
   * on Windows, use `python Navigator.py`
   * on MacOS and Linux, use `python3 Navigator.py`
+  * to get debug information, use `Navigator.py debug`
 
 _If you are an actual developer, you probably already know what you are doing. This is intended for my friends, or anyone else who wants to mess around with the game_
 
