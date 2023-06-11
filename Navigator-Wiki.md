@@ -141,21 +141,43 @@ Here is a brief and unprofessional breakdown of the source code:
     * `getNewID()` get a new user ID for leaderboard database connection
 
 * ### Unlocks
+  * Stores user ship unlocks as well as unlock criteria
+
 * ### Game
+  * Handles main game functions
+
 * ### Event
+  * Handles timed game events
+
 * ### Menu
+  * Handles menu loops
+
 * ### Player
+  * Player ship object
+
 * ### Obstacle
+  * Obstacle object
+
 * ### Cave
+  * Cave object
+
 * ### Laser
+  * Player-fired laser object
+
 * ### EnemyLaser
+  * Enemy-fired laser object
+
 * ### Explosion
+  * Handles obstacle explosion animations
+
 * ### Point
+  * Powerup objects
 * ### Icon
+  * Menu meteor icon objects
+
 * ### BackgroundShip
-
+  * Credit screen background objects
 ***
-
 **Created by Mike Pistolesi**\
 with art by Collin Guetta\
 music by Dylan Kusenko\
