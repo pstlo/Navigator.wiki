@@ -36,9 +36,7 @@ _If you are an actual developer, you probably already know what you are doing. T
 
 # Documentation (in progress)
 
-I would like to apologize to anyone whose eyes I may have offended whilst attempting to read my code. It is not standardized by any means, nor is it particularly well written. I intend to break the source code up into multiple files if needed, but for now am using indentation folding in my IDEs to keep my sanity while writing.
-
-Here is a brief and unprofessional breakdown of the source code:
+I would like to apologize to anyone whose eyes I may have offended whilst attempting to read my code. It is not standardized by any means, nor is it particularly well written. Here is a brief and unprofessional breakdown of the source code:
 
 ## Classes
 * ### Settings
